@@ -1,0 +1,87 @@
+{#{% include 'base/global/partials/head.html' %}#}
+
+{% load static %}
+<!DOCTYPE html> <!-- Declara que o documento segue o padrão HTML5 -->
+<html lang="pt-BR"> <!-- Início do HTML e definição do idioma como Português do Brasil -->
+<head> <!-- Cabeçalho: contém metadados e configurações da página -->
+    <meta charset="UTF-8"> <!-- Define a codificação dos caracteres (UTF-8 suporta acentos) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Ajusta a página para telas móveis (responsiva) -->
+    <title>Estrelas da Oficina</title> <!-- Título que aparece na aba do navegador -->
+    {% include 'estilo_local_mechanic/estilo.html' %}
+
+</head> <!-- Fim do cabeçalho -->
+<body> <!-- Início do corpo do documento (conteúdo visível) -->
+    <header> <!-- Cabeçalho com título e subtítulo da página -->
+        <h1>Estrelas da Oficina</h1> <!-- Título principal da página -->
+        <p>Conheça os mecânicos que fazem nossa oficina brilhar</p> <!-- Subtítulo explicativo -->
+    </header> <!-- Fim do cabeçalho -->
+
+    <main> <!-- Área principal de conteúdo -->
+        <section class="grid" aria-label="Lista de mecânicos com foto, música e informações"> <!-- Seção em grade que agrupa os cards -->
+            <!-- Mecânico 1 -->
+            <article class="card"> <!-- Card individual do primeiro mecânico -->
+                <img src="https://via.placeholder.com/600x400?text=Carlos+Silva" alt="Foto de Carlos Silva, mecânico geral"> <!-- Imagem do mecânico (placeholder com texto) -->
+                <div class="card-content"> <!-- Contêiner do conteúdo textual do card -->
+                    <h2>Carlos Silva</h2> <!-- Nome do mecânico -->
+                    <p class="meta"><strong>Especialidade:</strong> Mecânico Geral • <strong>Experiência:</strong> 10 anos</p> <!-- Linha com especialidade e experiência -->
+                    <p class="desc">Responsável por revisões completas, freios e manutenção preventiva de várias marcas.</p> <!-- Descrição breve do profissional -->
+                    <div class="player"> <!-- Seção do player de música -->
+                        <p class="meta"><strong>Música:</strong> "Clássico do rock que traduz foco e precisão"</p> <!-- Texto explicando a escolha musical -->
+                        <iframe src="https://www.youtube.com/embed/VIDEO_ID_1" title="Música que define Carlos Silva" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"> <!-- Iframe do YouTube com a música (substituir VIDEO_ID_1 pelo ID real) -->
+                        </iframe> <!-- Fim do iframe -->
+                    </div> <!-- Fim da área do player -->
+                </div> <!-- Fim do conteúdo do card -->
+            </article> <!-- Fim do card do mecânico 1 -->
+
+            <!-- Mecânico 2 -->
+            <article class="card"> <!-- Card individual do segundo mecânico -->
+                <img src="https://via.placeholder.com/600x400?text=Aline+Rocha" alt="Foto de Aline Rocha, especialista em elétrica"> <!-- Imagem do mecânico (placeholder) -->
+                <div class="card-content"> <!-- Contêiner do conteúdo textual -->
+                    <h2>Aline Rocha</h2> <!-- Nome do mecânico -->
+                    <p class="meta"><strong>Especialidade:</strong> Elétrica • <strong>Experiência:</strong> 7 anos</p> <!-- Especialidade e tempo de experiência -->
+                    <p class="desc">Especialista em diagnóstico eletrônico, chicotes e painéis. Resolve problemas “invisíveis”.</p> <!-- Descrição breve -->
+                    <div class="player"> <!-- Seção de música -->
+                        <p class="meta"><strong>Música:</strong> "Eletrônica suave para quem ama precisão nos detalhes"</p> <!-- Texto sobre a música -->
+                        <iframe src="https://www.youtube.com/embed/VIDEO_ID_2" title="Música que define Aline Rocha" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"> <!-- Player incorporado do YouTube -->
+                        </iframe> <!-- Fim do iframe -->
+                    </div> <!-- Fim da área do player -->
+                </div> <!-- Fim do conteúdo do card -->
+            </article> <!-- Fim do card do mecânico 2 -->
+
+            <!-- Mecânico 3 -->
+            <article class="card"> <!-- Card individual do terceiro mecânico -->
+                <img src="https://via.placeholder.com/600x400?text=Rafael+Souza" alt="Foto de Rafael Souza, especialista em suspensão"> <!-- Imagem do mecânico (placeholder) -->
+                <div class="card-content"> <!-- Contêiner do conteúdo textual -->
+                    <h2>Rafael Souza</h2> <!-- Nome do mecânico -->
+                    <p class="meta"><strong>Especialidade:</strong> Suspensão • <strong>Experiência:</strong> 8 anos</p> <!-- Especialidade e experiência -->
+                    <p class="desc">Regulagem e preparação de suspensão para conforto e performance, sob medida.</p> <!-- Descrição do profissional -->
+                    <div class="player"> <!-- Seção de música -->
+                        <p class="meta"><strong>Música:</strong> "Instrumental dinâmica, energia no ponto certo"</p> <!-- Texto sobre a música escolhida -->
+                        <iframe src="https://www.youtube.com/embed/VIDEO_ID_3" title="Música que define Rafael Souza" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"> <!-- Iframe com player do YouTube -->
+                        </iframe> <!-- Fim do iframe -->
+                    </div> <!-- Fim da área do player -->
+                </div> <!-- Fim do conteúdo do card -->
+            </article> <!-- Fim do card do mecânico 3 -->
+
+            <!-- Mecânico 4 (exemplo adicional) -->
+            <article class="card"> <!-- Card individual do quarto mecânico -->
+                <img src="https://via.placeholder.com/600x400?text=Mariana+Lima" alt="Foto de Mariana Lima, especialista em injeção eletrônica"> <!-- Imagem do mecânico (placeholder) -->
+                <div class="card-content"> <!-- Contêiner de conteúdo -->
+                    <h2>Mariana Lima</h2> <!-- Nome do mecânico -->
+                    <p class="meta"><strong>Especialidade:</strong> Injeção Eletrônica • <strong>Experiência:</strong> 7 anos</p> <!-- Texto de especialidade e experiência -->
+                    <p class="desc">Diagnóstico de ECU, limpeza de bicos e ajustes finos de mistura de combustível.</p> <!-- Descrição breve -->
+                    <div class="player"> <!-- Seção de música -->
+                        <p class="meta"><strong>Música:</strong> "Synthwave técnica, precisão e ritmo"</p> <!-- Texto sobre música -->
+                        <iframe src="https://www.youtube.com/embed/VIDEO_ID_4" title="Música que define Mariana Lima" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"> <!-- Player YouTube -->
+                        </iframe> <!-- Fim do iframe -->
+                    </div> <!-- Fim do player -->
+                </div> <!-- Fim do conteúdo do card -->
+            </article> <!-- Fim do card do mecânico 4 -->
+        </section> <!-- Fim da seção em grade -->
+    </main> <!-- Fim da área principal -->
+
+    <footer> <!-- Rodapé do site -->
+        <p>&copy; 2025 Oficina de Motocicletas — Estrelas da Oficina</p> <!-- Texto de direitos autorais -->
+    </footer> <!-- Fim do rodapé -->
+</body> <!-- Fim do corpo do documento -->
+</html> <!-- Fim do documento HTML -->

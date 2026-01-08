@@ -1,0 +1,110 @@
+<style> /* Início do CSS interno para estilizar a página */
+        :root { /* Variáveis CSS globais para cores e espaçamentos */
+            --bg: #f4f4f9; /* Cor de fundo da página */
+            --text: #333; /* Cor padrão do texto */
+            --primary: #222; /* Cor principal (cabeçalho e rodapé) */
+            --card: #fff; /* Cor de fundo dos cards */
+            --border: #ddd; /* Cor das bordas dos cards */
+            --shadow: rgba(0,0,0,0.1); /* Sombra suave para relevo */
+        }
+
+        * { box-sizing: border-box; } /* Inclui bordas e padding no cálculo de largura/altura */
+
+        body { /* Estilos do corpo do documento */
+            margin: 0; /* Remove margens padrão do navegador */
+            background: var(--bg); /* Define a cor de fundo usando variável CSS */
+            color: var(--text); /* Define cor padrão do texto */
+            font-family: Arial, Helvetica, sans-serif; /* Define fonte da página */
+            line-height: 1.5; /* Aumenta legibilidade do texto */
+        }
+
+        header { /* Cabeçalho superior da página */
+            background: var(--primary); /* Cor de fundo do cabeçalho */
+            color: #fff; /* Cor do texto do cabeçalho */
+            text-align: center; /* Centraliza o conteúdo horizontalmente */
+            padding: 32px 16px; /* Espaçamento interno (topo/baixo e laterais) */
+        }
+
+        header h1 { /* Estilo do título principal */
+            margin: 0; /* Remove margem superior/inferior padrão */
+            font-size: 2.2rem; /* Tamanho maior para destaque */
+            letter-spacing: 0.5px; /* Leve espaçamento entre letras */
+        }
+
+        header p { /* Subtítulo do cabeçalho */
+            margin: 8px 0 0; /* Margem superior pequena e remove margem inferior padrão */
+            opacity: 0.9; /* Leve transparência para suavizar o texto */
+        }
+
+        main { /* Área principal do conteúdo */
+            max-width: 1200px; /* Limita a largura máxima para melhor leitura */
+            margin: 0 auto; /* Centraliza o conteúdo na página */
+            padding: 20px; /* Espaçamento interno do main */
+        }
+
+        .grid { /* Contêiner em grade para organizar os cards */
+            display: grid; /* Usa CSS Grid para o layout */
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); /* Colunas responsivas (mínimo 320px) */
+            gap: 20px; /* Espaço entre os cards */
+        }
+
+        .card { /* Card individual de cada mecânico */
+            background: var(--card); /* Fundo branco */
+            border: 1px solid var(--border); /* Borda sutil ao redor */
+            border-radius: 12px; /* Cantos arredondados do card */
+            overflow: hidden; /* Esconde partes que ultrapassam o card (como imagens) */
+            box-shadow: 0 4px 12px var(--shadow); /* Sombra leve para destacar o card */
+        }
+
+        .card img { /* Imagem de capa do card */
+            width: 100%; /* Ocupa toda a largura do card */
+            height: 220px; /* Define altura fixa para as imagens */
+            object-fit: cover; /* Corta/ajusta a imagem sem distorção */
+            display: block; /* Remove possíveis “espaços” abaixo da imagem */
+        }
+
+        .card-content { /* Área de texto e informações do card */
+            padding: 16px; /* Espaçamento interno do conteúdo */
+        }
+
+        .card h2 { /* Nome do mecânico (título do card) */
+            margin: 0 0 10px; /* Margem inferior para separar do texto seguinte */
+            color: #222; /* Cor mais escura para destaque */
+            font-size: 1.4rem; /* Tamanho do título do card */
+        }
+
+        .meta { /* Linha com especialidade e experiência */
+            margin: 6px 0; /* Margem vertical pequena */
+            color: #555; /* Cor de texto secundária */
+            font-size: 0.95rem; /* Tamanho levemente menor */
+        }
+
+        .desc { /* Parágrafo descritivo do profissional */
+            margin: 10px 0; /* Margem vertical média */
+        }
+
+        .player { /* Área do player incorporado (música) */
+            margin-top: 12px; /* Espaço acima do player */
+            border-top: 1px solid var(--border); /* Linha separadora acima do player */
+            padding-top: 12px; /* Espaço interno acima do player */
+        }
+
+        .player iframe { /* Estilos do iframe de música (YouTube/Spotify) */
+            width: 100%; /* Largura total do card */
+            height: 80px; /* Altura reduzida: ideal para faixas/players embutidos */
+            border: none; /* Remove a borda padrão do iframe */
+        }
+
+        footer { /* Rodapé da página */
+            background: var(--primary); /* Cor de fundo escura */
+            color: #fff; /* Texto branco */
+            text-align: center; /* Centraliza o conteúdo do rodapé */
+            padding: 16px; /* Espaçamento interno */
+            margin-top: 28px; /* Espaço acima do rodapé para separar do conteúdo */
+        }
+
+        @media (max-width: 480px) { /* Regras para telas muito pequenas (celulares) */
+            header h1 { font-size: 1.8rem; } /* Reduz o tamanho do título no celular */
+            .card img { height: 180px; } /* Reduz a altura da imagem para caber melhor */
+        }
+    </style> <!-- Fim dos estilos CSS internos -->

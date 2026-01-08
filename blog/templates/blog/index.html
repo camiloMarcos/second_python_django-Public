@@ -1,0 +1,72 @@
+{% include "base/global/partials/head.html" %}
+{#estilo DENTRO DO APP DLOG#}
+{#{% load static %}#}
+{#<!DOCTYPE html>             <!-- Declara o tipo de documento: HTML5 -->#}
+{#<html lang="pt-BR">         <!-- Início do documento HTML, definindo o idioma como Português (Brasil) -->#}
+{#<head>                      <!-- Cabeçalho do documento: metadados e configurações -->#}
+{#    <meta charset="UTF-8">  <!-- Define a codificação de caracteres como UTF-8 (suporta acentos) -->#}
+{##}
+{#    <title>Blog Garage777</title>     <!-- Título que aparece na aba do navegador -->#}
+{#    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Ajusta o layout para dispositivos móveis -->#}
+{#    <link  rel ="stylesheet" href="{%static '/css/../../../base/global/partials/estilo_padrao.css' %}">#}
+{#</head> <!-- Fim do cabeçalho -->#}
+
+{#<body> <!-- Início do corpo do documento: conteúdo visível -->#}
+    <header> <!-- Cabeçalho da página com título e descrição -->
+        <h1>BLOGOficina GARAGE777</h1> <!-- Título principal do site -->
+        <p>Peças, serviços e profissionais especializados</p> <!-- Subtítulo/descrição -->
+    </header> <!-- Fim do cabeçalho -->
+
+    <nav> <!-- Barra de navegação do site -->
+{#        <a href="{% url 'home' %}">Início</a>#}
+        <a href="{% url 'blog:blog'%}">Blog</a> <!-- Link âncora para a seção de Blog -->
+        <a href="#pecas">Peças</a> <!-- Link âncora para a seção de Peças -->
+        <a href="#servicos">Serviços</a> <!-- Link âncora para a seção de Serviços -->
+        <a href="catalogo.html">Catálogo de Profissionais</a> <!-- Link para página externa com o catálogo -->
+
+    </nav> <!-- Fim da navegação -->
+{% block posts %}
+    {% include 'base/global/partials/postblock.html' %}
+{% endblock %}
+
+    <main> <!-- Conteúdo principal da página -->
+        <section id="blog"> <!-- Seção do blog com posts recentes -->
+            <h2>Últimas do Blog</h2> <!-- Título da seção do blog -->
+            <div class="card"> <!-- Primeiro card de post -->
+                <h3>Dicas de manutenção preventiva</h3> <!-- Título do post -->
+                <p>Saiba como manter sua moto sempre em dia e evitar problemas futuros.</p> <!-- Resumo do post -->
+            </div> <!-- Fim do card -->
+            <div class="card"> <!-- Segundo card de post -->
+                <h3>Novidades em peças</h3> <!-- Título do post -->
+                <p>Confira os lançamentos mais recentes para personalizar sua motocicleta.</p> <!-- Resumo do post -->
+            </div> <!-- Fim do card -->
+        </section> <!-- Fim da seção do blog -->
+
+        <section id="pecas"> <!-- Seção de peças disponíveis -->
+            <h2>Peças</h2> <!-- Título da seção -->
+            <p>Trabalhamos com peças originais e paralelas de alta qualidade.</p> <!-- Descrição geral -->
+            <ul> <!-- Lista de tipos de peças -->
+                <li>Pneus</li> <!-- Item da lista: Pneus -->
+                <li>Pastilhas de freio</li> <!-- Item da lista: Pastilhas -->
+                <li>Filtros de óleo</li> <!-- Item da lista: Filtros -->
+                <li>Baterias</li> <!-- Item da lista: Baterias -->
+            </ul> <!-- Fim da lista -->
+        </section> <!-- Fim da seção de peças -->
+
+        <section id="servicos"> <!-- Seção de serviços oferecidos -->
+            <h2>Serviços</h2> <!-- Título da seção -->
+            <p>Oferecemos serviços especializados para sua moto:</p> <!-- Introdução -->
+            <ul> <!-- Lista de serviços -->
+                <li>Troca de óleo</li> <!-- Serviço: troca de óleo -->
+                <li>Revisão completa</li> <!-- Serviço: revisão geral -->
+                <li>Balanceamento e alinhamento</li> <!-- Serviço: balanceamento/alinhamento -->
+                <li>Instalação de acessórios</li> <!-- Serviço: instalação de acessórios -->
+            </ul> <!-- Fim da lista -->
+        </section> <!-- Fim da seção de serviços -->
+    </main> <!-- Fim do conteúdo principal -->
+
+    <footer> <!-- Rodapé do site -->
+        <p>&copy; 2025 Oficina de Motocicletas - Todos os direitos reservados</p> <!-- Texto de direitos autorais -->
+    </footer> <!-- Fim do rodapé -->
+</body> <!-- Fim do corpo do documento -->
+</html> <!-- Fim do documento HTML -->
